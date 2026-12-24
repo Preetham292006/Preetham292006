@@ -46,9 +46,11 @@ const preetham = {
 
 <p align="left">
   <a href="https://github.com/Preetham292006/warmhands-blanket-run">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Preetham292006&repo=warmhands-blanket-run&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" alt="warmhands-blanket-run"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Preetham292006&repo=warmhands-blanket-run&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&v=2" alt="warmhands-blanket-run"/>
   </a>
 </p>
+
+**Topics:** `aws` `eventbridge` `lambda` `nextjs` `python` `serverless` `sqs`
 
 | Layer | Technology |
 | :--- | :--- |
@@ -65,9 +67,11 @@ const preetham = {
 
 <p align="left">
   <a href="https://github.com/Preetham292006/SKYLINE-WEATHER-MONITOR">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Preetham292006&repo=SKYLINE-WEATHER-MONITOR&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" alt="SKYLINE-WEATHER-MONITOR"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Preetham292006&repo=SKYLINE-WEATHER-MONITOR&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&v=2" alt="SKYLINE-WEATHER-MONITOR"/>
   </a>
 </p>
+
+**Topics:** `express` `mongodb` `nodejs` `react` `render` `vercel`
 
 | Layer | Technology |
 | :--- | :--- |
@@ -84,9 +88,11 @@ const preetham = {
 
 <p align="left">
   <a href="https://github.com/Preetham292006/CreatorRise">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Preetham292006&repo=CreatorRise&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" alt="CreatorRise"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Preetham292006&repo=CreatorRise&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&v=2" alt="CreatorRise"/>
   </a>
 </p>
+
+**Topics:** `android` `gradle` `java` `rest-api` `sql`
 
 | Layer | Technology |
 | :--- | :--- |
@@ -95,6 +101,15 @@ const preetham = {
 | Docs & Quality | Architecture Specs, API Docs, Security & Test Reports |
 
 **[Download APK (v1.0.0)](https://github.com/Preetham292006/CreatorRise/releases/tag/v1.0.0)** • **[Source Code](https://github.com/Preetham292006/CreatorRise)**
+
+---
+
+#### 4. MedLens-AI
+*Medical terminology & lab education assistant built with TypeScript, Gemini Flash & grounded RAG UI.*
+
+**Topics:** `ai` `gemini` `nextjs` `rag` `typescript`
+
+**[Source Code](https://github.com/Preetham292006/MedLens-AI)**
 
 ---
 
