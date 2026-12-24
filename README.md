@@ -94,7 +94,7 @@ const preetham = {
 | Backend & DB | REST API, SQL Schema Migrations (`v7–v13`) |
 | Docs & Quality | Architecture Specs, API Docs, Security & Test Reports |
 
-**[Source Code](https://github.com/Preetham292006/CreatorRise)**
+**[Download APK (v1.0.0)](https://github.com/Preetham292006/CreatorRise/releases/tag/v1.0.0)** • **[Source Code](https://github.com/Preetham292006/CreatorRise)**
 
 ---
 
