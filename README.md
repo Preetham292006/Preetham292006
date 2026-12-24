@@ -107,7 +107,7 @@ const preetham = {
 #### 4. MedLens-AI
 *Medical terminology & lab education assistant built with TypeScript, Gemini Flash & grounded RAG UI.*
 
-**Topics:** `ai` `gemini` `nextjs` `rag` `typescript`
+**Topics:** `ai` `gemini` `rag` `typescript`
 
 **[Source Code](https://github.com/Preetham292006/MedLens-AI)**
 
