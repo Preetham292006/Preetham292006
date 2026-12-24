@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0284c7&height=200&section=header&text=Preetham%20Pallerla&fontSize=46&fontColor=7dd3fc&animation=twinkling&fontAlignY=38&desc=CS%20Undergrad%20'28%20%7C%20Full-Stack%2C%20AWS%20Serverless%20%26%20Android&descAlignY=62&descSize=18" width="100%" alt="Header Banner"/>
-</div>
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0284c7&height=200&section=header&text=Preetham%20Pallerla&fontSize=46&fontColor=7dd3fc&animation=twinkling&fontAlignY=38&desc=CS%20Undergrad%20'28%20%7C%20Full-Stack%2C%20AWS%20Serverless%20and%20Android&descAlignY=62&descSize=18" width="100%" alt="Header Banner"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=Building+Event-Driven+Cloud+Systems+on+AWS;Full-Stack+Web+(Next.js+%7C+React+%7C+Node.js+%7C+MongoDB);Android+Engineering+%7C+Kotlin+%26+Backend+APIs;Open+for+SDE+Internships+(2027)" alt="Typing SVG" />
